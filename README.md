@@ -1,16 +1,62 @@
-# React + Vite
+﻿# Nexora Technologies
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+A modern responsive business website built using React and Vite.
 
-Currently, two official plugins are available:
+## Live Website
+https://nexora-technologies-woad-kappa.vercel.app/
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## GitHub Repository
+https://github.com/Abolifaye13/Nexora-Technologies
 
-## React Compiler
+## Features
+- Responsive homepage and navigation
+- Mobile hamburger menu
+- Services section
+- Portfolio category filters
+- Interactive project details modal
+- About section
+- Contact form with frontend validation
+- Dark and light theme toggle
+- Theme preference saved using localStorage
+- Responsive footer
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Technologies Used
+- React
+- JavaScript
+- Vite
+- HTML5
+- CSS3
+- CSS Grid and Flexbox
+- localStorage
+- Vercel
 
-## Expanding the Oxlint configuration
+## Installation
+```bash
+git clone https://github.com/Abolifaye13/Nexora-Technologies.git
+cd Nexora-Technologies
+npm install
+npm run dev
+```
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+## Production Build
+```bash
+npm run build
+npm run preview
+```
+
+## Testing
+- Navigation and section links
+- Portfolio filters and modal
+- Contact form validation
+- Theme switching and persistence
+- Mobile responsiveness
+- Production build
+
+## Lighthouse Results
+Previously recorded scores: Performance 99, Accessibility 100, Best Practices 100, SEO 100.
+
+## Deployment
+Deployed using Vercel with GitHub integration.
+
+## Internship Assignment
+The Developers Arena Full Stack Java Internship - Month 1 Assignment.
