@@ -1,0 +1,262 @@
+﻿
+.about-page {
+  padding: 80px 8%;
+  color: #f5f5f7;
+  background: #080d19;
+}
+
+.about-page section {
+  margin-bottom: 110px;
+}
+
+.section-label {
+  display: inline-block;
+  color: #8b7cff;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 3px;
+  margin-bottom: 18px;
+}
+
+.about-page h2 {
+  font-size: clamp(30px, 4vw, 48px);
+  line-height: 1.2;
+  margin-bottom: 22px;
+}
+
+.about-page h2 span {
+  color: #8b7cff;
+}
+
+.about-page p {
+  color: #a7adbd;
+  line-height: 1.8;
+}
+
+.about-hero {
+  display: grid;
+  grid-template-columns: 1.2fr 0.8fr;
+  align-items: center;
+  gap: 50px;
+  min-height: 350px;
+}
+
+.about-hero-content > p {
+  max-width: 550px;
+  font-size: 17px;
+}
+
+.about-hero-card {
+  padding: 40px;
+  border: 1px solid #34314f;
+  border-radius: 22px;
+  background: linear-gradient(135deg, #17152c, #101827);
+  text-align: center;
+}
+
+.about-star {
+  display: block;
+  color: #a394ff;
+  font-size: 48px;
+  margin-bottom: 15px;
+}
+
+.about-hero-card h3 {
+  font-size: 23px;
+  margin-bottom: 10px;
+}
+
+.about-hero-card strong {
+  display: block;
+  margin-top: 30px;
+  letter-spacing: 5px;
+  color: #a394ff;
+}
+
+.about-story {
+  max-width: 850px;
+}
+
+.about-story > p {
+  margin-bottom: 15px;
+}
+
+.mission-vision {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 22px;
+  margin-top: 35px;
+}
+
+.info-card,
+.value-card {
+  padding: 28px;
+  background: #111a2a;
+  border: 1px solid #273249;
+  border-radius: 16px;
+  transition: transform 0.3s, border-color 0.3s;
+}
+
+.info-card:hover,
+.value-card:hover {
+  transform: translateY(-6px);
+  border-color: #8b7cff;
+}
+
+.info-card h3,
+.value-card h3 {
+  font-size: 21px;
+  margin-bottom: 12px;
+}
+
+.values-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+  margin-top: 30px;
+}
+
+.value-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 25px;
+}
+
+.value-top span:first-child {
+  font-size: 30px;
+}
+
+.value-top span:last-child {
+  color: #8b7cff;
+  font-weight: 700;
+}
+
+.tech-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  margin-top: 30px;
+}
+
+.tech-item {
+  padding: 13px 22px;
+  background: #151d30;
+  border: 1px solid #34314f;
+  border-radius: 30px;
+  color: #d7d3ff;
+  transition: background 0.3s, transform 0.3s;
+}
+
+.tech-item:hover {
+  background: #5142a8;
+  transform: translateY(-4px);
+}
+
+.about-contact {
+  padding: 65px 30px;
+  text-align: center;
+  border: 1px solid #34314f;
+  border-radius: 24px;
+  background: linear-gradient(135deg, #17152c, #111a2a);
+}
+
+.about-contact p {
+  max-width: 600px;
+  margin: 0 auto 28px;
+}
+
+.about-contact-btn {
+  display: inline-flex;
+  gap: 12px;
+  align-items: center;
+  padding: 14px 28px;
+  border-radius: 30px;
+  background: #5945c5;
+  color: white;
+  text-decoration: none;
+  font-weight: 600;
+  transition: background 0.3s, transform 0.3s;
+}
+
+.about-contact-btn:hover {
+  background: #5e4bd0;
+  transform: translateY(-3px);
+}
+
+@media (max-width: 768px) {
+  .about-page {
+    padding: 55px 6%;
+  }
+
+  .about-hero,
+  .mission-vision {
+    grid-template-columns: 1fr;
+  }
+
+  .values-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .about-page section {
+    margin-bottom: 75px;
+  }
+}
+
+@media (max-width: 480px) {
+  .about-hero-card {
+    padding: 28px 20px;
+  }
+
+  .about-contact {
+    padding: 45px 20px;
+  }
+
+  .tech-list {
+    gap: 10px;
+  }
+
+  .tech-item {
+    padding: 10px 16px;
+    font-size: 13px;
+  }
+}
+
+/* LIGHT THEME */
+:root[data-theme="light"] .about-page {
+  background: #f8fafc;
+  color: #172033;
+}
+
+:root[data-theme="light"] .about-page p {
+  color: #64748b;
+}
+
+:root[data-theme="light"] .about-hero-card,
+:root[data-theme="light"] .about-contact {
+  background: linear-gradient(135deg, #ffffff, #f1f5f9);
+  border-color: #e2e8f0;
+}
+
+:root[data-theme="light"] .about-hero-card h3 {
+  color: #172033;
+}
+
+:root[data-theme="light"] .info-card,
+:root[data-theme="light"] .value-card {
+  background: #ffffff;
+  border-color: #e2e8f0;
+  box-shadow: 0 6px 20px rgba(15, 23, 42, 0.04);
+}
+
+:root[data-theme="light"] .info-card h3,
+:root[data-theme="light"] .value-card h3 {
+  color: #172033;
+}
+
+:root[data-theme="light"] .tech-item {
+  background: #ffffff;
+  border-color: #e2e8f0;
+  color: #475569;
+}
+
