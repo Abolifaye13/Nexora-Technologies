@@ -34,7 +34,7 @@ function App() {
         <section className="hero" id="home">
           <div className="hero-content">
             <span className="hero-tag">
-              âœ¦ INNOVATE. CREATE. GROW.
+              ✦ INNOVATE. CREATE. GROW.
             </span>
 
             <h1>
@@ -51,7 +51,7 @@ function App() {
 
             <div className="hero-buttons">
               <a href="#services" className="primary-btn">
-                Explore Services â†’
+                Explore Services →
               </a>
 
               <a href="#portfolio" className="secondary-btn">
@@ -79,14 +79,14 @@ function App() {
 
           <div className="hero-visual">
             <div className="visual-card">
-              <div className="visual-icon">âœ¦</div>
+              <div className="visual-icon">✦</div>
               <h2>Digital Innovation</h2>
               <p>Turning bold ideas into reality.</p>
               <div className="visual-line"></div>
 
               <div className="visual-bottom">
                 <span>CREATIVE SOLUTIONS</span>
-                <span>2026 â†—</span>
+                <span>2026 ↗</span>
               </div>
             </div>
           </div>
