@@ -1,4 +1,5 @@
 
+import { Link } from "react-router-dom";
 import "../styles/About.css";
 
 const values = [
@@ -120,9 +121,9 @@ function About() {
         <span className="section-label">GET IN TOUCH</span>
         <h2>Let's Build Something Great</h2>
         <p>Have an idea? Let's discuss your next project.</p>
-        <a href="#contact" className="about-contact-btn">
+        <Link to="/contact" className="about-contact-btn">
           Let's Talk <span>↗</span>
-        </a>
+        </Link>
       </section>
     </div>
   );

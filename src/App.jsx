@@ -1,8 +1,16 @@
-﻿import React, { useEffect, useState } from "react";
+﻿
+import React, { useEffect, useState } from "react";
+import {
+  BrowserRouter,
+  Routes,
+  Route,
+  useLocation,
+} from "react-router-dom";
 
 import Navbar from "./components/Navbar";
 import Footer from "./components/Footer";
 
+import Home from "./pages/Home";
 import Services from "./pages/Services";
 import Portfolio from "./pages/Portfolio";
 import About from "./pages/About";
@@ -10,7 +18,17 @@ import Contact from "./pages/Contact";
 
 import "./App.css";
 
-function App() {
+function ScrollToTop() {
+  const { pathname } = useLocation();
+
+  useEffect(() => {
+    window.scrollTo(0, 0);
+  }, [pathname]);
+
+  return null;
+}
+
+function AppContent() {
   const [theme, setTheme] = useState(
     () => localStorage.getItem("nexora-theme") || "dark"
   );
@@ -28,78 +46,30 @@ function App() {
 
   return (
     <>
+      <ScrollToTop />
+
       <Navbar theme={theme} toggleTheme={toggleTheme} />
 
       <main>
-        <section className="hero" id="home">
-          <div className="hero-content">
-            <span className="hero-tag">
-              ✦ INNOVATE. CREATE. GROW.
-            </span>
-
-            <h1>
-              Building Digital
-              <span> Experiences</span>
-              That Matter.
-            </h1>
-
-            <p>
-              We help businesses transform their ideas into
-              powerful digital solutions through technology,
-              creativity and innovation.
-            </p>
-
-            <div className="hero-buttons">
-              <a href="#services" className="primary-btn">
-                Explore Services →
-              </a>
-
-              <a href="#portfolio" className="secondary-btn">
-                View Our Work
-              </a>
-            </div>
-
-            <div className="hero-stats">
-              <div>
-                <h2>50+</h2>
-                <p>Projects Delivered</p>
-              </div>
-
-              <div>
-                <h2>30+</h2>
-                <p>Happy Clients</p>
-              </div>
-
-              <div>
-                <h2>5+</h2>
-                <p>Years Experience</p>
-              </div>
-            </div>
-          </div>
-
-          <div className="hero-visual">
-            <div className="visual-card">
-              <div className="visual-icon">✦</div>
-              <h2>Digital Innovation</h2>
-              <p>Turning bold ideas into reality.</p>
-              <div className="visual-line"></div>
-
-              <div className="visual-bottom">
-                <span>CREATIVE SOLUTIONS</span>
-                <span>2026 ↗</span>
-              </div>
-            </div>
-          </div>
-        </section>
-
-        <Services />
-        <Portfolio />
-        <About />
-        <Contact />
+        <Routes>
+          <Route path="/" element={<Home />} />
+          <Route path="/services" element={<Services />} />
+          <Route path="/portfolio" element={<Portfolio />} />
+          <Route path="/about" element={<About />} />
+          <Route path="/contact" element={<Contact />} />
+        </Routes>
       </main>
 
       <Footer />
     </>
+  );
+}
+
+function App() {
+  return (
+    <BrowserRouter>
+      <AppContent />
+    </BrowserRouter>
   );
 }
 

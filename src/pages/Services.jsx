@@ -1,5 +1,6 @@
 
 import React from "react";
+import { Link } from "react-router-dom";
 import "../styles/Services.css";
 
 const services = [
@@ -64,9 +65,9 @@ function Services() {
             <h3>{service.title}</h3>
             <p>{service.description}</p>
 
-            <a href="#contact" className="service-link">
+            <Link to="/contact" className="service-link">
               Explore Service <span>↗</span>
-            </a>
+            </Link>
           </article>
         ))}
       </div>

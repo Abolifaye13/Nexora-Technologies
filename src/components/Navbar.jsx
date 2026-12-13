@@ -1,25 +1,26 @@
 ﻿
 import React, { useState } from "react";
+import { Link, NavLink } from "react-router-dom";
 import "../styles/Navbar.css";
 
 function Navbar({ theme, toggleTheme }) {
   const [menuOpen, setMenuOpen] = useState(false);
 
   const navLinks = [
-    { name: "Home", href: "#home" },
-    { name: "Services", href: "#services" },
-    { name: "Portfolio", href: "#portfolio" },
-    { name: "About", href: "#about" },
-    { name: "Contact", href: "#contact" },
+    { name: "Home", path: "/" },
+    { name: "Services", path: "/services" },
+    { name: "Portfolio", path: "/portfolio" },
+    { name: "About", path: "/about" },
+    { name: "Contact", path: "/contact" },
   ];
 
   const closeMenu = () => setMenuOpen(false);
 
   return (
     <header className="navbar">
-      <a href="#home" className="navbar-logo" onClick={closeMenu}>
+      <Link to="/" className="navbar-logo" onClick={closeMenu}>
         NEXORA<span>.</span>
-      </a>
+      </Link>
 
       <div className="navbar-actions">
         <button
@@ -46,16 +47,22 @@ function Navbar({ theme, toggleTheme }) {
       <nav
         id="primary-navigation"
         className={menuOpen ? "nav-links open" : "nav-links"}
+        aria-label="Main navigation"
       >
         {navLinks.map((link) => (
-          <a key={link.name} href={link.href} onClick={closeMenu}>
+          <NavLink
+            key={link.name}
+            to={link.path}
+            onClick={closeMenu}
+            end={link.path === "/"}
+          >
             {link.name}
-          </a>
+          </NavLink>
         ))}
 
-        <a href="#contact" className="nav-cta" onClick={closeMenu}>
+        <Link to="/contact" className="nav-cta" onClick={closeMenu}>
           Get Started
-        </a>
+        </Link>
       </nav>
     </header>
   );

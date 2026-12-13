@@ -1,5 +1,6 @@
 
 import React, { useEffect, useState } from "react";
+import { Link } from "react-router-dom";
 import "../styles/Portfolio.css";
 
 const projects = [
@@ -47,7 +48,6 @@ function Portfolio() {
   const [activeCategory, setActiveCategory] = useState("All");
   const [selectedProject, setSelectedProject] = useState(null);
 
-  // Close popup using Escape key
   useEffect(() => {
     const handleEscape = (event) => {
       if (event.key === "Escape") {
@@ -82,7 +82,6 @@ function Portfolio() {
         </p>
       </div>
 
-      {/* CATEGORY FILTERS */}
       <div className="portfolio-filters">
         {categories.map((category) => (
           <button
@@ -101,7 +100,6 @@ function Portfolio() {
         ))}
       </div>
 
-      {/* PROJECT CARDS */}
       <div className="portfolio-grid">
         {filteredProjects.map((project) => (
           <article className="portfolio-card" key={project.id}>
@@ -137,7 +135,6 @@ function Portfolio() {
         ))}
       </div>
 
-      {/* PROJECT DETAILS POPUP */}
       {selectedProject && (
         <div
           className="project-modal-overlay"
@@ -173,12 +170,12 @@ function Portfolio() {
             <h3>Technologies Used</h3>
             <p>{selectedProject.tech}</p>
 
-            <a
-              href="#contact"
+            <Link
+              to="/contact"
               onClick={() => setSelectedProject(null)}
             >
               Discuss a Similar Project →
-            </a>
+            </Link>
           </div>
         </div>
       )}
