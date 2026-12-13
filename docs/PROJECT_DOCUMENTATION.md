@@ -87,6 +87,42 @@ The application follows a component-based frontend architecture.
 \- \*\*App:\*\* Main website layout and section coordination.
 
 
+flowchart TD
+    A["App.jsx"] --> B["BrowserRouter"]
+    B --> C["Navbar"]
+    B --> D["Routes"]
+    B --> E["Footer"]
+
+    D --> F["Home"]
+    D --> G["Services"]
+    D --> H["Portfolio"]
+    D --> I["About"]
+    D --> J["Contact"]
+
+    C --> K["Mobile Menu"]
+    C --> L["Theme Toggle"]
+    H --> M["Category Filters"]
+    H --> N["Project Details Modal"]
+    J --> O["Contact Form Validation"]
+
+
+flowchart TD
+    A["User"] --> B["Navbar"]
+    B --> C["React Router"]
+    C --> D["Home Route"]
+    C --> E["Services Route"]
+    C --> F["Portfolio Route"]
+    C --> G["About Route"]
+    C --> H["Contact Route"]
+
+    A --> I["Theme Toggle"]
+    I --> J["App Theme State"]
+    J --> K["Update Theme"]
+    K --> L["CSS Theme Classes"]
+    L --> M["Updated Website Appearance"]
+    J --> N["localStorage"]
+    N --> J
+
 
 \## 5. Design Decisions
 
@@ -249,6 +285,15 @@ The following functionality was manually tested:
 \- About section.
 
 \- Contact form validation.
+
+flowchart TD
+    A["User enters form details"] --> B["Submit Form"]
+    B --> C{"Input valid?"}
+    C -->|No| D["Display validation errors"]
+    C -->|Yes| E["Display success message"]
+    D --> F["User corrects details"]
+    F --> B
+
 
 \- Theme switching and persistence.
 
